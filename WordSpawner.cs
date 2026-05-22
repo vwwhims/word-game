@@ -1,0 +1,14 @@
+using UnityEngine;
+
+public class WordSpawner : MonoBehaviour
+{
+    public GameObject wordPrefab;
+    public WordDisplay SpawnWord ()
+    {
+       GameObject wordObject = Instantiate(wordPrefab);
+       WordDisplay wordDisplay = wordObject.GetComponent<WordDisplay>();
+
+       return wordDisplay;
+
+    }
+}
